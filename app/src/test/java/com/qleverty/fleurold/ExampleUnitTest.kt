@@ -1,4 +1,4 @@
-package com.qleverty.fleur
+package com.qleverty.fleurold
 
 import org.junit.Test
 

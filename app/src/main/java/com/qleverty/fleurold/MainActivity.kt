@@ -1,4 +1,4 @@
-package com.qleverty.fleur
+package com.qleverty.fleurold
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

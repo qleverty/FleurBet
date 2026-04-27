@@ -1,4 +1,4 @@
-package com.qleverty.fleur
+package com.qleverty.fleurold
 
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
